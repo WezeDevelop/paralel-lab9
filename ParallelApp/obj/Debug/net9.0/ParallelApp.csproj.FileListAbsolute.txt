@@ -1,0 +1,14 @@
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/bin/Debug/net9.0/ParallelApp
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/bin/Debug/net9.0/ParallelApp.deps.json
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/bin/Debug/net9.0/ParallelApp.runtimeconfig.json
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/bin/Debug/net9.0/ParallelApp.dll
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/bin/Debug/net9.0/ParallelApp.pdb
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.AssemblyInfoInputs.cache
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.AssemblyInfo.cs
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.csproj.CoreCompileInputs.cache
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.dll
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/refint/ParallelApp.dll
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.pdb
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ParallelApp.genruntimeconfig.cache
+/Users/romankuteiko/Desktop/НУПП/3 курс/паралельні обчислення/lab9/ParallelApp/obj/Debug/net9.0/ref/ParallelApp.dll
